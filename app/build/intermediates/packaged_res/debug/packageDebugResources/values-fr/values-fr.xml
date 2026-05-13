@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AndroidWorld</string>
+    <string name="boton">Explorer</string>
+    <string name="subtitulo">Explorer l\'univers Android</string>
+    <string name="titulo">Bienvenue sur Android!</string>
+</resources>

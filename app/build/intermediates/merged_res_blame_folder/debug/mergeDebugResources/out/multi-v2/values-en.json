@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.androidworld.app-mergeDebugResources-29:/values-en/values-en.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Zarathustra\\Downloads\\AndroidWorld_Simple\\simple_project\\app\\src\\main\\res\\values-en\\strings.xml",
+                    "from": {
+                        "startLines": "2,5,4,3",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,229,160,105",
+                        "endColumns": "49,41,68,54",
+                        "endOffsets": "100,266,224,155"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,105,147,216",
+                        "endColumns": "49,41,68,54",
+                        "endOffsets": "100,142,211,266"
+                    }
+                }
+            ]
+        }
+    ]
+}
